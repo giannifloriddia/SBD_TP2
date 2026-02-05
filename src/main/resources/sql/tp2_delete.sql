@@ -1,0 +1,40 @@
+DROP VIEW IF EXISTS historico;
+
+DROP TABLE IF EXISTS produtos_usados;
+DROP TABLE IF EXISTS sintomas;
+DROP TABLE IF EXISTS medic_prescrit;
+
+DROP TABLE IF EXISTS desparasitacao;
+DROP TABLE IF EXISTS consulta;
+DROP TABLE IF EXISTS cirurgia;
+DROP TABLE IF EXISTS tratamento_terapeutico;
+DROP TABLE IF EXISTS exame_complementar;
+DROP TABLE IF EXISTS exame_fisico;
+DROP TABLE IF EXISTS vacinacao;
+DROP TABLE IF EXISTS resultados;
+
+DROP TABLE IF EXISTS servico;
+
+DROP TABLE IF EXISTS filiacao;
+DROP TABLE IF EXISTS alergias;
+DROP TABLE IF EXISTS cores;
+DROP TABLE IF EXISTS outras_distintivas;
+
+DROP TABLE IF EXISTS ficha;
+DROP TABLE IF EXISTS horario;
+
+DROP TABLE IF EXISTS veterinario;
+DROP TABLE IF EXISTS rececionista;
+DROP TABLE IF EXISTS gerente;
+DROP TABLE IF EXISTS empresa;
+DROP TABLE IF EXISTS contactos;
+DROP TABLE IF EXISTS cliente;
+
+DROP TABLE IF EXISTS predispgeneticas;
+DROP TABLE IF EXISTS cuidados_especificos;
+DROP TABLE IF EXISTS raca;
+DROP TABLE IF EXISTS padroes_atividade;
+DROP TABLE IF EXISTS especie;
+
+DROP TABLE IF EXISTS utilizador;
+DROP TABLE IF EXISTS clinica;
